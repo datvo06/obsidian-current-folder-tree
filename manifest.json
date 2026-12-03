@@ -1,0 +1,10 @@
+{
+  "id": "current-folder-tree",
+  "name": "Current Folder Tree",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "A file tree rooted at the active file's folder on disk, including folders outside the vault. Opens files outside the vault in an editable tab.",
+  "author": "Dat Nguyen",
+  "authorUrl": "https://github.com/datvo06",
+  "isDesktopOnly": true
+}
